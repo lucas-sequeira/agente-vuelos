@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T18:52+01:00",
+ "actualizado": "2026-12-08T06:54+01:00",
  "origen": "VLC",
  "total_destinos": 60,
  "vuelos": [
@@ -25,7 +25,7 @@
    "zona": "cerca",
    "precio": 29.98,
    "ida": "2026-12-14T06:35",
-   "vuelta": "2026-12-21T21:50",
+   "vuelta": "2026-12-21T08:10",
    "noches": 7,
    "normal": 29.98,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-14&dateIn=2026-12-21&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=PMI",
@@ -52,11 +52,11 @@
    "nombre_pais": "España",
    "zona": "cerca",
    "precio": 29.98,
-   "ida": "2027-01-06T13:55",
-   "vuelta": "2027-01-13T12:05",
+   "ida": "2026-12-14T22:15",
+   "vuelta": "2026-12-21T07:55",
    "noches": 7,
    "normal": 29.98,
-   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-06&dateIn=2027-01-13&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=SVQ",
+   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-14&dateIn=2026-12-21&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=SVQ",
    "motivo": "umbral"
   },
   {
@@ -74,31 +74,17 @@
    "motivo": "umbral"
   },
   {
-   "iata": "TRN",
-   "ciudad": "Turín",
-   "pais": "it",
-   "nombre_pais": "Italia",
-   "zona": "cerca",
-   "precio": 30.98,
-   "ida": "2027-01-15T05:45",
-   "vuelta": "2027-01-18T17:45",
-   "noches": 3,
-   "normal": 31.98,
-   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-15&dateIn=2027-01-18&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=TRN",
-   "motivo": null
-  },
-  {
    "iata": "IBZ",
    "ciudad": "Ibiza",
    "pais": "es",
    "nombre_pais": "España",
    "zona": "cerca",
    "precio": 31.55,
-   "ida": "2026-12-13T12:10",
-   "vuelta": "2026-12-20T13:35",
+   "ida": "2026-12-12T15:50",
+   "vuelta": "2026-12-19T17:15",
    "noches": 7,
    "normal": 31.55,
-   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-13&dateIn=2026-12-20&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=IBZ",
+   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-12&dateIn=2026-12-19&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=IBZ",
    "motivo": null
   },
   {
@@ -130,20 +116,6 @@
    "motivo": null
   },
   {
-   "iata": "TRS",
-   "ciudad": "Trieste",
-   "pais": "it",
-   "nombre_pais": "Italia",
-   "zona": "cerca",
-   "precio": 31.98,
-   "ida": "2026-12-12T08:45",
-   "vuelta": "2026-12-17T21:40",
-   "noches": 5,
-   "normal": 31.98,
-   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-12&dateIn=2026-12-17&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=TRS",
-   "motivo": null
-  },
-  {
    "iata": "BGY",
    "ciudad": "Bergamo",
    "pais": "it",
@@ -158,6 +130,34 @@
    "motivo": null
   },
   {
+   "iata": "TRN",
+   "ciudad": "Turín",
+   "pais": "it",
+   "nombre_pais": "Italia",
+   "zona": "cerca",
+   "precio": 32.98,
+   "ida": "2027-01-23T17:15",
+   "vuelta": "2027-01-30T14:55",
+   "noches": 7,
+   "normal": 31.98,
+   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-23&dateIn=2027-01-30&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=TRN",
+   "motivo": null
+  },
+  {
+   "iata": "TRS",
+   "ciudad": "Trieste",
+   "pais": "it",
+   "nombre_pais": "Italia",
+   "zona": "cerca",
+   "precio": 33.6,
+   "ida": "2026-12-12T08:45",
+   "vuelta": "2026-12-17T21:40",
+   "noches": 5,
+   "normal": 31.98,
+   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-12&dateIn=2026-12-17&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=TRS",
+   "motivo": null
+  },
+  {
    "iata": "FEZ",
    "ciudad": "Fes",
    "pais": "ma",
@@ -167,7 +167,7 @@
    "ida": "2027-01-25T23:30",
    "vuelta": "2027-01-30T13:05",
    "noches": 5,
-   "normal": 33.03,
+   "normal": 33.08,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-25&dateIn=2027-01-30&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=FEZ",
    "motivo": "umbral"
   },
@@ -186,6 +186,20 @@
    "motivo": null
   },
   {
+   "iata": "PMO",
+   "ciudad": "Palermo",
+   "pais": "it",
+   "nombre_pais": "Italia",
+   "zona": "cerca",
+   "precio": 34.98,
+   "ida": "2026-12-12T14:15",
+   "vuelta": "2026-12-17T21:30",
+   "noches": 5,
+   "normal": 30.48,
+   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-12&dateIn=2026-12-17&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=PMO",
+   "motivo": null
+  },
+  {
    "iata": "LIS",
    "ciudad": "Lisboa",
    "pais": "pt",
@@ -197,20 +211,6 @@
    "noches": 7,
    "normal": 37.98,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-23&dateIn=2027-01-30&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=LIS",
-   "motivo": null
-  },
-  {
-   "iata": "PMO",
-   "ciudad": "Palermo",
-   "pais": "it",
-   "nombre_pais": "Italia",
-   "zona": "cerca",
-   "precio": 35.98,
-   "ida": "2027-01-11T07:25",
-   "vuelta": "2027-01-18T09:55",
-   "noches": 7,
-   "normal": 30.48,
-   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-11&dateIn=2027-01-18&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=PMO",
    "motivo": null
   },
   {
@@ -251,7 +251,7 @@
    "ida": "2027-01-23T18:45",
    "vuelta": "2027-01-26T20:00",
    "noches": 3,
-   "normal": 32.06,
+   "normal": 32.56,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-23&dateIn=2027-01-26&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=TSF",
    "motivo": null
   },
@@ -268,6 +268,20 @@
    "normal": 36.98,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-24&dateIn=2027-01-29&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=TNG",
    "motivo": "umbral"
+  },
+  {
+   "iata": "TLS",
+   "ciudad": "Toulouse",
+   "pais": "fr",
+   "nombre_pais": "Francia",
+   "zona": "cerca",
+   "precio": 39.56,
+   "ida": "2027-01-24T10:35",
+   "vuelta": "2027-01-31T12:15",
+   "noches": 7,
+   "normal": 33.98,
+   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-24&dateIn=2027-01-31&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=TLS",
+   "motivo": null
   },
   {
    "iata": "MAN",
@@ -298,46 +312,18 @@
    "motivo": "umbral"
   },
   {
-   "iata": "TLS",
-   "ciudad": "Toulouse",
-   "pais": "fr",
-   "nombre_pais": "Francia",
-   "zona": "cerca",
-   "precio": 40.23,
-   "ida": "2027-02-12T06:20",
-   "vuelta": "2027-02-19T08:00",
-   "noches": 7,
-   "normal": 33.98,
-   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-12&dateIn=2027-02-19&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=TLS",
-   "motivo": null
-  },
-  {
    "iata": "PSA",
    "ciudad": "Pisa",
    "pais": "it",
    "nombre_pais": "Italia",
    "zona": "cerca",
-   "precio": 40.98,
-   "ida": "2027-01-30T12:25",
-   "vuelta": "2027-02-06T15:10",
-   "noches": 7,
-   "normal": 37.89,
-   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-30&dateIn=2027-02-06&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=PSA",
-   "motivo": null
-  },
-  {
-   "iata": "FMM",
-   "ciudad": "Memmingen",
-   "pais": "de",
-   "nombre_pais": "Alemania",
-   "zona": "media",
-   "precio": 43.98,
-   "ida": "2027-01-23T12:10",
-   "vuelta": "2027-01-25T16:10",
+   "precio": 41.98,
+   "ida": "2027-01-14T12:50",
+   "vuelta": "2027-01-16T09:55",
    "noches": 2,
-   "normal": 46.3,
-   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-23&dateIn=2027-01-25&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=FMM",
-   "motivo": "umbral"
+   "normal": 37.89,
+   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-14&dateIn=2027-01-16&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=PSA",
+   "motivo": null
   },
   {
    "iata": "NAP",
@@ -354,20 +340,6 @@
    "motivo": null
   },
   {
-   "iata": "FKB",
-   "ciudad": "Karlsruhe",
-   "pais": "de",
-   "nombre_pais": "Alemania",
-   "zona": "media",
-   "precio": 44.98,
-   "ida": "2027-01-23T19:25",
-   "vuelta": "2027-01-30T22:05",
-   "noches": 7,
-   "normal": 46.17,
-   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-23&dateIn=2027-01-30&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=FKB",
-   "motivo": "umbral"
-  },
-  {
    "iata": "WRO",
    "ciudad": "Wroclaw",
    "pais": "pl",
@@ -377,7 +349,7 @@
    "ida": "2027-02-13T21:40",
    "vuelta": "2027-02-20T18:05",
    "noches": 7,
-   "normal": 47.16,
+   "normal": 46.98,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-13&dateIn=2027-02-20&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=WRO",
    "motivo": "umbral"
   },
@@ -396,6 +368,20 @@
    "motivo": null
   },
   {
+   "iata": "FKB",
+   "ciudad": "Karlsruhe",
+   "pais": "de",
+   "nombre_pais": "Alemania",
+   "zona": "media",
+   "precio": 45.49,
+   "ida": "2027-01-23T19:25",
+   "vuelta": "2027-01-30T22:05",
+   "noches": 7,
+   "normal": 45.98,
+   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-23&dateIn=2027-01-30&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=FKB",
+   "motivo": "umbral"
+  },
+  {
    "iata": "BVA",
    "ciudad": "París",
    "pais": "fr",
@@ -410,18 +396,18 @@
    "motivo": null
   },
   {
-   "iata": "NTE",
-   "ciudad": "Nantes",
-   "pais": "fr",
-   "nombre_pais": "Francia",
-   "zona": "cerca",
-   "precio": 46.98,
-   "ida": "2027-02-04T14:30",
-   "vuelta": "2027-02-07T16:50",
-   "noches": 3,
-   "normal": 47.48,
-   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-04&dateIn=2027-02-07&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=NTE",
-   "motivo": null
+   "iata": "NRN",
+   "ciudad": "Düsseldorf",
+   "pais": "de",
+   "nombre_pais": "Alemania",
+   "zona": "media",
+   "precio": 46.57,
+   "ida": "2027-02-06T07:50",
+   "vuelta": "2027-02-13T11:05",
+   "noches": 7,
+   "normal": 49.84,
+   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-06&dateIn=2027-02-13&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=NRN",
+   "motivo": "umbral"
   },
   {
    "iata": "NUE",
@@ -429,26 +415,12 @@
    "pais": "de",
    "nombre_pais": "Alemania",
    "zona": "media",
-   "precio": 46.98,
-   "ida": "2027-01-22T14:40",
-   "vuelta": "2027-01-28T16:25",
-   "noches": 6,
+   "precio": 47.83,
+   "ida": "2027-01-28T13:40",
+   "vuelta": "2027-02-01T22:10",
+   "noches": 4,
    "normal": 43.98,
-   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-22&dateIn=2027-01-28&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=NUE",
-   "motivo": "umbral"
-  },
-  {
-   "iata": "NRN",
-   "ciudad": "Düsseldorf",
-   "pais": "de",
-   "nombre_pais": "Alemania",
-   "zona": "media",
-   "precio": 47.57,
-   "ida": "2027-02-06T07:50",
-   "vuelta": "2027-02-13T11:05",
-   "noches": 7,
-   "normal": 50.13,
-   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-06&dateIn=2027-02-13&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=NRN",
+   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-28&dateIn=2027-02-01&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=NUE",
    "motivo": "umbral"
   },
   {
@@ -466,18 +438,18 @@
    "motivo": "umbral"
   },
   {
-   "iata": "ACE",
-   "ciudad": "Lanzarote",
-   "pais": "es",
-   "nombre_pais": "España",
-   "zona": "lejos",
-   "precio": 49.89,
-   "ida": "2027-01-17T20:40",
-   "vuelta": "2027-01-22T07:10",
-   "noches": 5,
-   "normal": 42.89,
-   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-17&dateIn=2027-01-22&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=ACE",
-   "motivo": "umbral"
+   "iata": "NTE",
+   "ciudad": "Nantes",
+   "pais": "fr",
+   "nombre_pais": "Francia",
+   "zona": "cerca",
+   "precio": 47.98,
+   "ida": "2027-02-04T14:30",
+   "vuelta": "2027-02-07T16:50",
+   "noches": 3,
+   "normal": 46.98,
+   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-04&dateIn=2027-02-07&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=NTE",
+   "motivo": null
   },
   {
    "iata": "BHX",
@@ -485,12 +457,26 @@
    "pais": "gb",
    "nombre_pais": "Reino Unido",
    "zona": "media",
-   "precio": 49.98,
-   "ida": "2026-12-29T22:55",
-   "vuelta": "2026-12-31T16:05",
-   "noches": 2,
-   "normal": 40.48,
-   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-29&dateIn=2026-12-31&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=BHX",
+   "precio": 49.57,
+   "ida": "2027-01-21T14:10",
+   "vuelta": "2027-01-24T20:00",
+   "noches": 3,
+   "normal": 40.98,
+   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-21&dateIn=2027-01-24&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=BHX",
+   "motivo": "umbral"
+  },
+  {
+   "iata": "ACE",
+   "ciudad": "Lanzarote",
+   "pais": "es",
+   "nombre_pais": "España",
+   "zona": "lejos",
+   "precio": 49.89,
+   "ida": "2027-01-29T11:15",
+   "vuelta": "2027-02-05T07:10",
+   "noches": 7,
+   "normal": 42.89,
+   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-29&dateIn=2027-02-05&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=ACE",
    "motivo": "umbral"
   },
   {
@@ -508,12 +494,26 @@
    "motivo": "umbral"
   },
   {
+   "iata": "FMM",
+   "ciudad": "Memmingen",
+   "pais": "de",
+   "nombre_pais": "Alemania",
+   "zona": "media",
+   "precio": 49.98,
+   "ida": "2027-02-08T13:30",
+   "vuelta": "2027-02-15T16:10",
+   "noches": 7,
+   "normal": 46.3,
+   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-08&dateIn=2027-02-15&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=FMM",
+   "motivo": "umbral"
+  },
+  {
    "iata": "POZ",
    "ciudad": "Poznań",
    "pais": "pl",
    "nombre_pais": "Polonia",
    "zona": "media",
-   "precio": 50.98,
+   "precio": 52.98,
    "ida": "2027-01-18T18:10",
    "vuelta": "2027-01-25T14:25",
    "noches": 7,
@@ -559,7 +559,7 @@
    "ida": "2027-01-10T08:45",
    "vuelta": "2027-01-15T22:20",
    "noches": 5,
-   "normal": 53.48,
+   "normal": 53.98,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-10&dateIn=2027-01-15&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=SOF",
    "motivo": "umbral"
   },
@@ -573,22 +573,8 @@
    "ida": "2027-02-21T09:20",
    "vuelta": "2027-02-26T17:35",
    "noches": 5,
-   "normal": 55.97,
+   "normal": 55.98,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-21&dateIn=2027-02-26&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=CRL",
-   "motivo": null
-  },
-  {
-   "iata": "KRK",
-   "ciudad": "Cracovia",
-   "pais": "pl",
-   "nombre_pais": "Polonia",
-   "zona": "media",
-   "precio": 56.98,
-   "ida": "2027-02-20T21:05",
-   "vuelta": "2027-02-27T17:20",
-   "noches": 7,
-   "normal": 59.98,
-   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-20&dateIn=2027-02-27&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=KRK",
    "motivo": null
   },
   {
@@ -606,12 +592,26 @@
    "motivo": null
   },
   {
+   "iata": "KRK",
+   "ciudad": "Cracovia",
+   "pais": "pl",
+   "nombre_pais": "Polonia",
+   "zona": "media",
+   "precio": 57.98,
+   "ida": "2027-02-20T21:05",
+   "vuelta": "2027-02-27T17:20",
+   "noches": 7,
+   "normal": 59.48,
+   "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-20&dateIn=2027-02-27&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=KRK",
+   "motivo": null
+  },
+  {
    "iata": "BRI",
    "ciudad": "Bari",
    "pais": "it",
    "nombre_pais": "Italia",
    "zona": "cerca",
-   "precio": 60.39,
+   "precio": 61.39,
    "ida": "2027-02-19T17:15",
    "vuelta": "2027-02-22T20:20",
    "noches": 3,
@@ -629,7 +629,7 @@
    "ida": "2027-03-28T21:25",
    "vuelta": "2027-04-01T16:00",
    "noches": 4,
-   "normal": 65.98,
+   "normal": 65.55,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-28&dateIn=2027-04-01&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=WMI",
    "motivo": null
   },
@@ -639,11 +639,11 @@
    "pais": "at",
    "nombre_pais": "Austria",
    "zona": "media",
-   "precio": 65.34,
+   "precio": 64.01,
    "ida": "2027-02-18T06:10",
    "vuelta": "2027-02-21T06:20",
    "noches": 3,
-   "normal": 63.66,
+   "normal": 63.98,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-02-18&dateIn=2027-02-21&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=VIE",
    "motivo": null
   },
@@ -657,7 +657,7 @@
    "ida": "2027-03-28T12:45",
    "vuelta": "2027-03-31T22:40",
    "noches": 3,
-   "normal": 96.98,
+   "normal": 96.48,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-28&dateIn=2027-03-31&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=HHN",
    "motivo": null
   },
@@ -681,11 +681,11 @@
    "pais": "nl",
    "nombre_pais": "Países Bajos",
    "zona": "media",
-   "precio": 68.98,
+   "precio": 70.98,
    "ida": "2027-01-25T09:45",
    "vuelta": "2027-01-28T21:10",
    "noches": 3,
-   "normal": 56.98,
+   "normal": 57.48,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-25&dateIn=2027-01-28&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=EIN",
    "motivo": null
   },
@@ -727,7 +727,7 @@
    "ida": "2027-03-30T05:50",
    "vuelta": "2027-04-06T07:45",
    "noches": 7,
-   "normal": 84.98,
+   "normal": 84.48,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-30&dateIn=2027-04-06&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=EMA",
    "motivo": null
   },
@@ -755,7 +755,7 @@
    "ida": "2027-04-05T08:55",
    "vuelta": "2027-04-10T20:15",
    "noches": 5,
-   "normal": 110.98,
+   "normal": 108.98,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-05&dateIn=2027-04-10&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=ORK",
    "motivo": null
   },
@@ -765,11 +765,11 @@
    "pais": "ie",
    "nombre_pais": "Irlanda",
    "zona": "media",
-   "precio": 86.98,
+   "precio": 87.98,
    "ida": "2027-01-15T21:40",
    "vuelta": "2027-01-18T20:50",
    "noches": 3,
-   "normal": 84.91,
+   "normal": 85.34,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-15&dateIn=2027-01-18&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=DUB",
    "motivo": null
   },
@@ -779,11 +779,11 @@
    "pais": "de",
    "nombre_pais": "Alemania",
    "zona": "media",
-   "precio": 88.98,
+   "precio": 89.98,
    "ida": "2027-01-17T06:55",
    "vuelta": "2027-01-24T10:15",
    "noches": 7,
-   "normal": 81.48,
+   "normal": 83.48,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-17&dateIn=2027-01-24&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=BER",
    "motivo": null
   },
@@ -797,7 +797,7 @@
    "ida": "2027-04-10T11:15",
    "vuelta": "2027-04-15T16:35",
    "noches": 5,
-   "normal": 94.48,
+   "normal": 93.98,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-10&dateIn=2027-04-15&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=CAG",
    "motivo": null
   },
@@ -839,7 +839,7 @@
    "ida": "2027-04-08T21:25",
    "vuelta": "2027-04-11T14:00",
    "noches": 3,
-   "normal": 102.08,
+   "normal": 104.18,
    "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-08&dateIn=2027-04-11&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=FNC",
    "motivo": null
   }

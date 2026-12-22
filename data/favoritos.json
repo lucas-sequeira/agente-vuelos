@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T14:11+01:00",
+ "actualizado": "2026-12-22T23:37+01:00",
  "destinos": {
   "EDI": {
    "ciudad": "Edimburgo",
@@ -35,7 +35,7 @@
     },
     {
      "mes": "2027-05",
-     "precio": 116.98,
+     "precio": 115.98,
      "ida": "2027-05-15T22:10",
      "vuelta": "2027-05-18T06:15",
      "noches": 3,

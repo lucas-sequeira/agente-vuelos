@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T23:24+01:00",
+ "actualizado": "2026-12-24T13:57+01:00",
  "destinos": {
   "EDI": {
    "ciudad": "Edimburgo",
@@ -19,23 +19,23 @@
     },
     {
      "mes": "2027-03",
-     "precio": 132.98,
+     "precio": 192.76,
      "ida": "2027-03-30T10:50",
-     "vuelta": "2027-04-06T06:15",
-     "noches": 7,
-     "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-30&dateIn=2027-04-06&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=EDI"
+     "vuelta": "2027-04-01T08:50",
+     "noches": 2,
+     "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-30&dateIn=2027-04-01&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=EDI"
     },
     {
      "mes": "2027-04",
-     "precio": 78.98,
-     "ida": "2027-04-01T06:25",
-     "vuelta": "2027-04-06T06:15",
-     "noches": 5,
-     "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-01&dateIn=2027-04-06&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=EDI"
+     "precio": 96.98,
+     "ida": "2027-04-15T06:25",
+     "vuelta": "2027-04-22T08:50",
+     "noches": 7,
+     "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-15&dateIn=2027-04-22&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=EDI"
     },
     {
      "mes": "2027-05",
-     "precio": 106.98,
+     "precio": 104.98,
      "ida": "2027-05-15T22:10",
      "vuelta": "2027-05-18T06:15",
      "noches": 3,
@@ -43,7 +43,6 @@
     }
    ],
    "historial": {
-    "2026-10-24": 120.98,
     "2026-10-25": 116.98,
     "2026-10-26": 114.98,
     "2026-10-27": 109.98,
@@ -102,7 +101,8 @@
     "2026-12-20": 96.98,
     "2026-12-21": 93.98,
     "2026-12-22": 85.98,
-    "2026-12-23": 78.98
+    "2026-12-23": 78.98,
+    "2026-12-24": 96.98
    }
   }
  }

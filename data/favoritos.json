@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T22:13+01:00",
+ "actualizado": "2026-12-27T13:20+01:00",
  "destinos": {
   "EDI": {
    "ciudad": "Edimburgo",
@@ -19,11 +19,11 @@
     },
     {
      "mes": "2027-03",
-     "precio": 192.76,
+     "precio": 172.98,
      "ida": "2027-03-30T10:50",
-     "vuelta": "2027-04-01T08:50",
-     "noches": 2,
-     "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-30&dateIn=2027-04-01&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=EDI"
+     "vuelta": "2027-04-06T06:15",
+     "noches": 7,
+     "enlace": "https://www.ryanair.com/es/es/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-03-30&dateIn=2027-04-06&isConnectedFlight=false&discount=0&isReturn=true&promoCode=&originIata=VLC&destinationIata=EDI"
     },
     {
      "mes": "2027-04",
@@ -43,7 +43,6 @@
     }
    ],
    "historial": {
-    "2026-10-27": 109.98,
     "2026-10-28": 108.98,
     "2026-10-29": 132.98,
     "2026-10-30": 133.98,
@@ -102,7 +101,8 @@
     "2026-12-23": 78.98,
     "2026-12-24": 96.98,
     "2026-12-25": 96.98,
-    "2026-12-26": 96.98
+    "2026-12-26": 96.98,
+    "2026-12-27": 96.98
    }
   }
  }
